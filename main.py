@@ -236,7 +236,7 @@ def main():
             "5. Cập nhật tỷ giá quy đổi điểm (Hệ thống)\n"
             "6. Thoát chương trình\n"
             "======================================================")
-        choice = input("Chọn chức năng (1-5): ").strip()
+        choice = input("Chọn chức năng (1-6): ").strip()
 
         match choice:
             case "1":
